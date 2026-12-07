@@ -1,0 +1,6 @@
+{
+  "name": "LoyVici",
+  "description": "LoyVici is a creative design, research and innovation ecosystem helping organisations turn ideas, evidence and social challenges into things people can see, understand and act on.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

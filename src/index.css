@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Averia Serif Libre", Georgia, serif;
+  --font-script: "Akaya Kanadaka", cursive, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-loyvici-purple: #730170;
+  --color-loyvici-purple-deep: #520050;
+  --color-loyvici-turquoise: #03b5e5;
+  --color-loyvici-turquoise-ink: #027fa3;
+  --color-loyvici-ink: #141118;
+  --color-loyvici-muted: #554f5c;
+  --color-loyvici-canvas: #fafafb;
+  --color-loyvici-surface: #f2f1f5;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #141118;
+    background-color: #fafafb;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-script {
+    font-family: var(--font-script);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
