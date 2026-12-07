@@ -7,13 +7,13 @@ import {
 } from '../types';
 
 export const BRAND_ASSETS = {
-  primaryLogo: '/assets/aistudio/LoyVici_PRIMARY_LOGO_460f549a.png',
-  icon: '/assets/aistudio/LoyVici_logo_icon_daafcaee.png',
-  monochromeBlack: '/assets/aistudio/Monochrome_black_3310d72d.png',
-  monochromeWhite: '/assets/aistudio/Monochrome_white_d418ce49.png',
-  purpleSwatch: '/assets/aistudio/PURPLE_cf89a99b.png',
-  turquoiseSwatch: '/assets/aistudio/Turquoise_a8cb0b76.png',
-  fontsGuide: '/assets/aistudio/FONTS_ef81bfef.png',
+  primaryLogo: `${import.meta.env.BASE_URL}assets/aistudio/LoyVici_PRIMARY_LOGO_460f549a.png`,
+  icon: `${import.meta.env.BASE_URL}assets/aistudio/LoyVici_logo_icon_daafcaee.png`,
+  monochromeBlack: `${import.meta.env.BASE_URL}assets/aistudio/Monochrome_black_3310d72d.png`,
+  monochromeWhite: `${import.meta.env.BASE_URL}assets/aistudio/Monochrome_white_d418ce49.png`,
+  purpleSwatch: `${import.meta.env.BASE_URL}assets/aistudio/PURPLE_cf89a99b.png`,
+  turquoiseSwatch: `${import.meta.env.BASE_URL}assets/aistudio/Turquoise_a8cb0b76.png`,
+  fontsGuide: `${import.meta.env.BASE_URL}assets/aistudio/FONTS_ef81bfef.png`,
 };
 
 export const BRAND_COLORS = {
